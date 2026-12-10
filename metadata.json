@@ -1,0 +1,6 @@
+{
+  "name": "Cloud Bucket Storage Simulator",
+  "description": "Sistem simulasi bucket storage berbasis web untuk manajemen dokumen institusi pendidikan secara terstruktur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
